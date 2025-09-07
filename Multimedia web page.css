@@ -1,0 +1,81 @@
+ body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url('Background3.jpg');
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+header {
+  background-color: #3498db;
+  color: #fff;
+  padding: 1em;
+  text-align: center;
+}
+
+header nav {
+  margin-top: 1em;
+}
+
+.btn {
+  background-color: #f1c40f;
+  color: #333;
+  border: none;
+  padding: 0.5em 1em;
+  font-size: 1em;
+  cursor: pointer;
+  margin: 0 0.5em;
+  border-radius: 0.25em;
+}
+
+.btn:hover {
+  background-color: #ffd700;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2em;
+}
+
+section {
+  background-color: #f7f7f7;
+  padding: 1em;
+  margin-bottom: 1em;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+video, audio {
+  width: 100%;
+  height: auto;
+}
+footer {
+  background-color: #3498db;
+  color: #fff;
+  padding: 1em;
+  text-align: center;
+}
+
+footer p {
+  margin-bottom: 1em;
+}
+
+.social-media-links {
+  margin-top: 1em;
+}
+
+.social-media-links a {
+  margin: 0 0.5em;
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+.social-media-links a:hover {
+  color: #f1c40f;
+}
+
+.fa {
+  font-size: 1.5em;
+}
